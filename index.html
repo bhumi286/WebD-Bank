@@ -1,0 +1,79 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab Journal - Web Technologies</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- Prism.js for syntax highlighting -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Background Animated Elements -->
+  <div class="bg-shape shape1"></div>
+  <div class="bg-shape shape2"></div>
+  <div class="bg-shape shape3"></div>
+
+  <main class="app-container">
+    <aside class="sidebar">
+      <div class="logo-area">
+        <h1>Lab<span>Journal</span></h1>
+        <p>Web Technologies</p>
+      </div>
+      <nav class="nav-menu">
+        <button class="nav-btn active" data-section="html">
+          <span class="icon">🌐</span> HTML5
+        </button>
+        <button class="nav-btn" data-section="css">
+          <span class="icon">🎨</span> CSS3
+        </button>
+        <button class="nav-btn" data-section="js">
+          <span class="icon">⚡</span> JavaScript
+        </button>
+        <button class="nav-btn" data-section="php">
+          <span class="icon">🐘</span> PHP
+        </button>
+        <button class="nav-btn" data-section="react">
+          <span class="icon">⚛️</span> React
+        </button>
+      </nav>
+      <div class="sidebar-footer">
+        <p>© 2026 CS Dept</p>
+      </div>
+    </aside>
+
+    <section class="content-area">
+      <header class="top-header">
+        <h2 id="section-title">HTML5 Lab Questions</h2>
+        <div class="stats">
+          <span id="question-count">0 Questions</span>
+        </div>
+      </header>
+
+      <div class="controls-bar">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="search-input" placeholder="Search questions..." class="search-input">
+        </div>
+        <div class="filter-box">
+          <select id="filter-select" class="filter-select">
+            <option value="all">All Types</option>
+            <option value="interactive">Interactive</option>
+            <option value="code">Code Only</option>
+            <option value="completed">Completed</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="questions-grid" id="questions-container">
+        <!-- Questions will be dynamically inserted here -->
+      </div>
+    </section>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
